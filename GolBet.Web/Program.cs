@@ -65,6 +65,8 @@ builder.Services.AddScoped(
 // Specific repositories
 builder.Services.AddScoped<IMatchRepository, MatchRepository>();
 
+builder.Services.AddScoped<IBetRepository, BetRepository>();
+
 // AutoMapper
 builder.Services.AddAutoMapper(typeof(MappingProfile));
 
